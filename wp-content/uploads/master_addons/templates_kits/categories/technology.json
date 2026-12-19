@@ -127,5 +127,27 @@
         "preview_url": "https:\/\/el.master-addons.com\/zaplyte",
         "descriptions": "",
         "template_count": 14
+    },
+    {
+        "kit_id": "47",
+        "kit_name": "Tecpart",
+        "categories": [
+            "technology"
+        ],
+        "keywords": [
+            "design",
+            "functionality",
+            "multipage",
+            "single-page"
+        ],
+        "is_pro": 1,
+        "downloadable": 1,
+        "purchasable": 0,
+        "purchase_url": "",
+        "downloads": "",
+        "thumbnail": "https:\/\/rebobinando-radio.github.io\/wp-content\/uploads\/master_addons\/templates_kits\/thumbnails\/kit-Tecpart-thumb.webp",
+        "preview_url": "https:\/\/el.master-addons.com\/tecpart",
+        "descriptions": "",
+        "template_count": 12
     }
 ]

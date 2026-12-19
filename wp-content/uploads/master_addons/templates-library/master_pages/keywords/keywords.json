@@ -7,14 +7,20 @@
     "creative-button": "Creative Button",
     "dual-heading": "Dual Heading",
     "faq": "FAQ",
+    "flipbox": "Flipbox",
+    "google-map": "Google Map",
     "heading": "Heading",
     "hero-image": "Hero Image",
+    "image": "Image",
     "infobox": "Infobox",
     "logo-slider": "Logo Slider",
+    "more-articles": "More Articles",
     "pricing-table": "Pricing Table",
     "progress-bar": "Progress Bar",
+    "tabs": "Tabs",
     "team-members": "Team Members",
     "team-slider": "Team Slider",
     "testimonial": "Testimonial",
-    "text-editor": "Text Editor"
+    "text-editor": "Text Editor",
+    "video-player": "Video Player"
 }

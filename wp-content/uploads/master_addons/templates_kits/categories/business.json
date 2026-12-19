@@ -83,5 +83,49 @@
         "preview_url": "https:\/\/el.master-addons.com\/plumbiq",
         "descriptions": "",
         "template_count": 10
+    },
+    {
+        "kit_id": "46",
+        "kit_name": "Cleaner",
+        "categories": [
+            "business"
+        ],
+        "keywords": [
+            "design",
+            "functionality",
+            "multipage",
+            "single-page"
+        ],
+        "is_pro": 1,
+        "downloadable": 1,
+        "purchasable": 0,
+        "purchase_url": "",
+        "downloads": "",
+        "thumbnail": "https:\/\/rebobinando-radio.github.io\/wp-content\/uploads\/master_addons\/templates_kits\/thumbnails\/kit-Cleaner-thumb.webp",
+        "preview_url": "https:\/\/el.master-addons.com\/cleaner",
+        "descriptions": "",
+        "template_count": 11
+    },
+    {
+        "kit_id": "49",
+        "kit_name": "Cleanery",
+        "categories": [
+            "business"
+        ],
+        "keywords": [
+            "design",
+            "functionality",
+            "multipage",
+            "single-page"
+        ],
+        "is_pro": 1,
+        "downloadable": 1,
+        "purchasable": 0,
+        "purchase_url": "",
+        "downloads": "",
+        "thumbnail": "https:\/\/rebobinando-radio.github.io\/wp-content\/uploads\/master_addons\/templates_kits\/thumbnails\/kit-Cleanery-thumb.webp",
+        "preview_url": "https:\/\/el.master-addons.com\/cleanery",
+        "descriptions": "",
+        "template_count": 12
     }
 ]

@@ -84,6 +84,50 @@
             "preview_url": "https:\/\/el.master-addons.com\/plumbiq",
             "descriptions": "",
             "template_count": 10
+        },
+        {
+            "kit_id": "46",
+            "kit_name": "Cleaner",
+            "categories": [
+                "business"
+            ],
+            "keywords": [
+                "design",
+                "functionality",
+                "multipage",
+                "single-page"
+            ],
+            "is_pro": 1,
+            "downloadable": 1,
+            "purchasable": 0,
+            "purchase_url": "",
+            "downloads": "",
+            "thumbnail": "https:\/\/rebobinando-radio.github.io\/wp-content\/uploads\/master_addons\/templates_kits\/thumbnails\/kit-Cleaner-thumb.webp",
+            "preview_url": "https:\/\/el.master-addons.com\/cleaner",
+            "descriptions": "",
+            "template_count": 11
+        },
+        {
+            "kit_id": "49",
+            "kit_name": "Cleanery",
+            "categories": [
+                "business"
+            ],
+            "keywords": [
+                "design",
+                "functionality",
+                "multipage",
+                "single-page"
+            ],
+            "is_pro": 1,
+            "downloadable": 1,
+            "purchasable": 0,
+            "purchase_url": "",
+            "downloads": "",
+            "thumbnail": "https:\/\/rebobinando-radio.github.io\/wp-content\/uploads\/master_addons\/templates_kits\/thumbnails\/kit-Cleanery-thumb.webp",
+            "preview_url": "https:\/\/el.master-addons.com\/cleanery",
+            "descriptions": "",
+            "template_count": 12
         }
     ],
     "technology": [
@@ -215,6 +259,28 @@
             "preview_url": "https:\/\/el.master-addons.com\/zaplyte",
             "descriptions": "",
             "template_count": 14
+        },
+        {
+            "kit_id": "47",
+            "kit_name": "Tecpart",
+            "categories": [
+                "technology"
+            ],
+            "keywords": [
+                "design",
+                "functionality",
+                "multipage",
+                "single-page"
+            ],
+            "is_pro": 1,
+            "downloadable": 1,
+            "purchasable": 0,
+            "purchase_url": "",
+            "downloads": "",
+            "thumbnail": "https:\/\/rebobinando-radio.github.io\/wp-content\/uploads\/master_addons\/templates_kits\/thumbnails\/kit-Tecpart-thumb.webp",
+            "preview_url": "https:\/\/el.master-addons.com\/tecpart",
+            "descriptions": "",
+            "template_count": 12
         }
     ],
     "agency": [
@@ -514,6 +580,28 @@
             "preview_url": "https:\/\/el.master-addons.com\/balanciq",
             "descriptions": "",
             "template_count": 12
+        },
+        {
+            "kit_id": "48",
+            "kit_name": "Dental",
+            "categories": [
+                "health"
+            ],
+            "keywords": [
+                "design",
+                "functionality",
+                "multipage",
+                "single-page"
+            ],
+            "is_pro": 1,
+            "downloadable": 1,
+            "purchasable": 0,
+            "purchase_url": "",
+            "downloads": "",
+            "thumbnail": "https:\/\/rebobinando-radio.github.io\/wp-content\/uploads\/master_addons\/templates_kits\/thumbnails\/kit-Dental-thumb.webp",
+            "preview_url": "https:\/\/el.master-addons.com\/dental",
+            "descriptions": "",
+            "template_count": 9
         }
     ],
     "creative": [

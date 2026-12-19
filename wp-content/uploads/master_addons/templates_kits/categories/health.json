@@ -59,5 +59,27 @@
         "preview_url": "https:\/\/el.master-addons.com\/balanciq",
         "descriptions": "",
         "template_count": 12
+    },
+    {
+        "kit_id": "48",
+        "kit_name": "Dental",
+        "categories": [
+            "health"
+        ],
+        "keywords": [
+            "design",
+            "functionality",
+            "multipage",
+            "single-page"
+        ],
+        "is_pro": 1,
+        "downloadable": 1,
+        "purchasable": 0,
+        "purchase_url": "",
+        "downloads": "",
+        "thumbnail": "https:\/\/rebobinando-radio.github.io\/wp-content\/uploads\/master_addons\/templates_kits\/thumbnails\/kit-Dental-thumb.webp",
+        "preview_url": "https:\/\/el.master-addons.com\/dental",
+        "descriptions": "",
+        "template_count": 9
     }
 ]
